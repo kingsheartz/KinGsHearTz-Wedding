@@ -53,7 +53,8 @@ onMounted(() => {
 </script>
 
 <template>
-	<InvitationEnvelopeDark v-if="showIntro && isDark" @enter="onEnter" />
+	<InvitationEnvelopeDark v-if="showIntro" @enter="onEnter" />
+	<!-- <InvitationEnvelopeDark v-if="showIntro && isDark" @enter="onEnter" /> -->
 	<InvitationEnvelope v-else-if="showIntro && !isDark" @enter="onEnter" />
 
 	<template v-else>
